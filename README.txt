@@ -1,0 +1,1 @@
+Recovered May 2, 2026 HTML and CSS source. Original images were not located in the library. Restore the imagens folder using the filenames referenced in the HTML. Publish index.html and the other files at the GitHub Pages repository root.
